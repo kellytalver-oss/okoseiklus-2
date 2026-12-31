@@ -1,0 +1,1 @@
+Loodusalade illustratsioonid: AI-ga loodud fiktiivsed maastikud, mitte dokumentaalfotod.
